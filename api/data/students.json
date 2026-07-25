@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "age": 20,
+      "course": "Computer Science",
+      "level": "100"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "age": 22,
+      "course": "Mathematics",
+      "level": "200"
+    },
+    {
+      "id": 3,
+      "name": "Alice Johnson",
+      "age": 21,
+      "course": "Physics",
+      "level": "300"
+    }
+  ]
+}
